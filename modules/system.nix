@@ -80,9 +80,23 @@
     xserver.xkb.layout = "dk";
     displayManager.sddm.enable = true;
     desktopManager.plasma6.enable = true;
-    printing.enable = true;
 
     flatpak.enable = true;
+  };
+
+  #enable printing auto discovery
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
+
+  services.printing = {
+    enable = true;
+    drivers = with pkgs; [
+      cups-filters
+      cups-browsed
+    ];
   };
 
   # Fingerprint for lock screen + sudo. Boot login (SDDM) stays password-only so KWallet unlocks.
