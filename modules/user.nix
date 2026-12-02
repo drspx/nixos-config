@@ -115,10 +115,19 @@
       extraCompatPackages = [ pkgs.proton-ge-bin ];
     };
 
-    nix-ld.enable = true;
-    # for gaming
-    # gamemode.enable = true;
-    # gamescope.enable = true;
+    # Runtime libraries exposed to unpatched foreign binaries (e.g., Bevy/Rust releases)
+    nix-ld = {
+      enable = true;
+      libraries = with pkgs; [
+        stdenv.cc.cc.lib
+        alsa-lib
+        udev
+        vulkan-loader
+        libGL
+        wayland
+        libxkbcommon
+      ];
+    };
 
     partition-manager.enable = true;
 
