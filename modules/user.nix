@@ -16,6 +16,7 @@
       statix
       nil
       nixfmt
+      dix
 
       # dev
       clang
@@ -48,7 +49,6 @@
       # kde
       kdePackages.ktorrent
       kdePackages.kate
-      kdePackages.plasma-disks
 
       # gaming
       heroic
