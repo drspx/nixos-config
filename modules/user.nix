@@ -48,6 +48,7 @@
       # kde
       kdePackages.ktorrent
       kdePackages.kate
+      kdePackages.plasma-disks
 
       # gaming
       heroic
@@ -64,9 +65,13 @@
     fish.enable = true;
     git = {
       enable = true;
-      config.user = {
-        name = "drspx";
-        email = "76571284+drspx@users.noreply.github.com";
+      config = {
+        user = {
+          name = "drspx";
+          email = "76571284+drspx@users.noreply.github.com";
+        };
+        fetch.prune = true;
+        push.autoSetupRemote = true;
       };
     };
     neovim = {
@@ -104,6 +109,11 @@
           };
           "calendar.view.isoWeekNumbering" = {
             Value = true;
+            Status = "default";
+          };
+          # Disable threaded view by default
+          "mailnews.default_view_flags" = {
+            Value = 0;
             Status = "default";
           };
         };

@@ -70,6 +70,7 @@
     pciutils # lspci
     usbutils # lsusb
     dnsutils # dig
+    smartmontools
   ];
 
   services = {
@@ -82,21 +83,21 @@
     desktopManager.plasma6.enable = true;
 
     flatpak.enable = true;
-  };
 
-  #enable printing auto discovery
-  services.avahi = {
-    enable = true;
-    nssmdns4 = true;
-    openFirewall = true;
-  };
+    #enable printing auto discovery
+    avahi = {
+      enable = true;
+      nssmdns4 = true;
+      openFirewall = true;
+    };
 
-  services.printing = {
-    enable = true;
-    drivers = with pkgs; [
-      cups-filters
-      cups-browsed
-    ];
+    printing = {
+      enable = true;
+      drivers = with pkgs; [
+        cups-filters
+        cups-browsed
+      ];
+    };
   };
 
   # Fingerprint for lock screen + sudo. Boot login (SDDM) stays password-only so KWallet unlocks.
