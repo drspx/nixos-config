@@ -70,6 +70,7 @@
     pciutils # lspci
     usbutils # lsusb
     dnsutils # dig
+    smartmontools
   ];
 
   services = {
@@ -96,10 +97,6 @@
         cups-filters
         cups-browsed
       ];
-    };
-    smartd = {
-      enable = true;
-      autodetect = true;
     };
   };
 

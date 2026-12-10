@@ -48,6 +48,7 @@
       # kde
       kdePackages.ktorrent
       kdePackages.kate
+      kdePackages.plasma-disks
 
       # gaming
       heroic
