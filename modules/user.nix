@@ -69,9 +69,8 @@
           name = "drspx";
           email = "76571284+drspx@users.noreply.github.com";
         };
-        fetch = {
-          prune = true;
-        };
+        fetch.prune = true;
+        push.autoSetupRemote = true;
       };
     };
     neovim = {
