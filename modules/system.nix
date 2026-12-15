@@ -102,7 +102,10 @@
 
   # Fingerprint for lock screen + sudo. Boot login (SDDM) stays password-only so KWallet unlocks.
   services.fprintd.enable = true;
-  security.pam.services.sddm.fprintAuth = false;
+  systemd.services.fprintd.serviceConfig.TimeoutStopSec = "5s";
+  powerManagement.resumeCommands = ''
+    ${pkgs.systemd}/bin/systemctl restart fprintd.service
+  '';
 
   # Intel iGPU hardware video decoding (VA-API)
   hardware.graphics.extraPackages = [ pkgs.intel-media-driver ];
