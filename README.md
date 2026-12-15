@@ -92,7 +92,7 @@ Manual: `nh clean all --keep 5`.
 
 ## Fingerprint
 
-Works for the lock screen and sudo; boot login uses the password (so KWallet unlocks).
+Works for the lock screen and sudo; boot login uses the password (so KWallet unlocks). The `fprintd` service is restarted after resume to reinitialize the reader.
 Enroll a finger: System Settings → Users → Configure Fingerprint Authentication, or `fprintd-enroll`.
 Test with `fprintd-verify`.
 
