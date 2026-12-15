@@ -102,6 +102,7 @@
 
   # Fingerprint for lock screen + sudo. Boot login (SDDM) stays password-only so KWallet unlocks.
   services.fprintd.enable = true;
+  systemd.services.fprintd.serviceConfig.TimeoutStopSec = "5s";
   security.pam.services.sddm.fprintAuth = false;
   powerManagement.resumeCommands = ''
     ${pkgs.systemd}/bin/systemctl restart fprintd.service
