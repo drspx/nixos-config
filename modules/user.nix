@@ -45,6 +45,7 @@
       vlc
       qalculate-qt
       spotify
+      sioyek
 
       # kde
       kdePackages.ktorrent
