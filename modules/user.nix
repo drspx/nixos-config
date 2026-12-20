@@ -56,6 +56,10 @@
       lutris
       protonup-qt
 
+      # cli tools
+      mmv
+      tealdeer
+
       (callPackage "${inputs.otpdash}/package.nix" { })
 
       (kdePackages.callPackage ./kgamma.nix { })
