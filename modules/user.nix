@@ -50,6 +50,7 @@
       # kde
       kdePackages.ktorrent
       kdePackages.kate
+      kdePackages.kclock
 
       # gaming
       heroic
