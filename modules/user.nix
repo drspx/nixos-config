@@ -31,6 +31,7 @@
       tree-sitter # LazyVim's treesitter needs the CLI
       lazygit
       lsd
+      python3
       nodejs
       jdk25
       pkl
