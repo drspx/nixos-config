@@ -71,6 +71,7 @@
     usbutils # lsusb
     dnsutils # dig
     smartmontools
+    python3.out
   ];
 
   services = {
