@@ -145,6 +145,8 @@
 
     partition-manager.enable = true;
 
+    kdeconnect.enable = true;
+
   };
 
   environment.shellAliases.n = "nvim";
